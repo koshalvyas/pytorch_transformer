@@ -1,4 +1,2 @@
-from src.utils.config import Config
-from src.utils.logger import Logger
-
-__all__ = ["Config", "Logger"]
+from src.data.vocabulary import Vocabulary
+__all__ = ["Vocabulary"]
