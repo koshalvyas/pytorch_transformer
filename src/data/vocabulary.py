@@ -6,6 +6,7 @@ Responsibilities:
   - Encode text to a list of integer indices
   - Decode a list of indices back to a string
   - Save and load vocabulary to/from a JSON file
+  
 """
 
 from __future__ import annotations
