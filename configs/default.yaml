@@ -1,0 +1,36 @@
+# ================================================================
+# default.yaml — Single source of truth for all hyperparameters.
+# Never hardcode these values in any .py file.
+# ================================================================
+
+# ── Data ─────────────────────────────────────────────────────────
+data:
+  dataset_name: "imdb"           # HuggingFace dataset identifier
+  max_vocab: 20000               # Maximum vocabulary size
+  max_seq_len: 256               # Truncate sequences longer than this
+  num_classes: 2                 # Number of output classes
+
+# ── Model ────────────────────────────────────────────────────────
+model:
+  embed_dim: 128                 # Embedding layer dimension
+  hidden_dim: 256                # LSTM hidden state dimension
+  n_layers: 2                    # Number of stacked LSTM layers
+  dropout: 0.3                   # Dropout probability (applied in Embedding + before FC)
+  bidirectional: true            # Use bidirectional LSTM
+
+# ── Training ─────────────────────────────────────────────────────
+training:
+  batch_size: 64                 # Samples per training batch
+  epochs: 5                      # Number of full passes over the training set
+  lr: 0.001                      # Adam learning rate
+  clip_grad_norm: 1.0            # Max gradient norm for clipping (prevents exploding gradients)
+  val_every_n_epochs: 1          # Run validation after every N epochs
+
+# ── Paths ────────────────────────────────────────────────────────
+paths:
+  checkpoint_dir: "checkpoints"  # Directory to save best model
+  vocab_path: "checkpoints/vocab.json"  # Vocabulary save path
+  log_file: "logs/training.log"  # Log file path
+
+# ── Device ───────────────────────────────────────────────────────
+device: "auto"                   # "auto" → use GPU if available, else CPU

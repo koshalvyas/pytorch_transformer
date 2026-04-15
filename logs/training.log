@@ -1,0 +1,28 @@
+2026-04-15 15:26:31 [INFO] Logger initialised → log file: F:\projects\pytorch-transformer\logs\training.log
+2026-04-15 15:26:31 [INFO] Sprint 1 test
+2026-04-15 15:26:31 [INFO] Epoch   Train Loss    Train Acc     Val Loss      Val Acc     Time (s)
+2026-04-15 15:26:31 [INFO] --------------------------------------------------------------------
+2026-04-15 15:26:31 [INFO] 1       0.4800        0.7700        0.3900        0.8300      42.3
+2026-04-15 15:56:21 [INFO] Logger initialised → log file: F:\projects\pytorch-transformer\logs\training.log
+2026-04-15 15:56:21 [INFO] ==================================================
+2026-04-15 15:56:21 [INFO]   Run configuration
+2026-04-15 15:56:21 [INFO] ==================================================
+2026-04-15 15:56:21 [INFO]   device                   : cuda
+2026-04-15 15:56:21 [INFO]   dataset_name             : imdb
+2026-04-15 15:56:21 [INFO]   max_vocab                : 20000
+2026-04-15 15:56:21 [INFO]   max_seq_len              : 256
+2026-04-15 15:56:21 [INFO]   num_classes              : 2
+2026-04-15 15:56:21 [INFO]   embed_dim                : 128
+2026-04-15 15:56:21 [INFO]   hidden_dim               : 256
+2026-04-15 15:56:21 [INFO]   n_layers                 : 2
+2026-04-15 15:56:21 [INFO]   dropout                  : 0.3
+2026-04-15 15:56:21 [INFO]   bidirectional            : True
+2026-04-15 15:56:21 [INFO]   batch_size               : 64
+2026-04-15 15:56:21 [INFO]   epochs                   : 5
+2026-04-15 15:56:21 [INFO]   lr                       : 0.001
+2026-04-15 15:56:21 [INFO]   clip_grad_norm           : 1.0
+2026-04-15 15:56:21 [INFO]   val_every_n_epochs       : 1
+2026-04-15 15:56:21 [INFO]   checkpoint_dir           : checkpoints
+2026-04-15 15:56:21 [INFO]   vocab_path               : checkpoints\vocab.json
+2026-04-15 15:56:21 [INFO]   log_file                 : logs\training.log
+2026-04-15 15:56:21 [INFO] ==================================================
